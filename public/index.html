@@ -168,7 +168,7 @@ footer a{font-weight:600}
         </svg>
         <span class="kicker" id="kick">Gold and stock perps · real orders</span>
         <h1>RWA round: SomniaX vs the DEXs and CEXs.</h1>
-        <p class="lede">Gold, Nvidia and SpaceX perps. An onchain order book lines up against QFEX, Hyperliquid, Aster, Binance and Bybit. <b>One real order each</b>, fired at the same instant on the market you pick. The first venue to confirm your order wins.</p>
+        <p class="lede">Gold, oil and stock perps, from Nvidia and SpaceX to Anthropic. An onchain order book lines up against QFEX, Hyperliquid, Aster, Binance and Bybit. <b>One real order each</b>, fired at the same instant on the market you pick. The first venue to confirm your order wins.</p>
       </div>
       <div class="ticket">
         <div class="thead"><span>Your ticket</span><span id="raceNo">Race 1</span></div>
@@ -274,6 +274,13 @@ const STOCKS = { // gold and stock perps listed on SomniaX mainnet and on every 
   XAU: { pool: '0x8d45d7d288180847e775c99f5751d239955d67f0', qfex: 'GOLD-USD', hyperliquid: 'xyz:GOLD', aster: 'xauusdt', binance: 'XAUUSDT', bybit: 'XAUUSDT' },
   NVDA: { pool: '0x163286025fa172202959d2e1e5a35ba2e212ae9f', qfex: 'NVDA-USD', hyperliquid: 'xyz:NVDA', aster: 'nvdausdt', binance: 'NVDAUSDT', bybit: 'NVDAUSDT' },
   SPCX: { pool: '0xd20b1a1b44a4bb844e4e428323e519bea01a9138', qfex: 'SPCX-USD', hyperliquid: 'xyz:SPCX', aster: 'spcxusdt', binance: 'SPCXUSDT', bybit: 'SPCXUSDT' },
+  WTI: { pool: '0xf7590cf1f44d262ba492fbeec7ea0d9b2f52f2fd', qfex: 'CL-USD', hyperliquid: 'xyz:CL', aster: 'clusdt', binance: 'CLUSDT', bybit: 'CLUSDT' },
+  ANT: { pool: '0xc8a6a44b310d7a081b0346b85d53edffb39bb38b', qfex: 'ANTHROPIC-USD', hyperliquid: 'xyz:ANT', aster: 'antusdt', binance: 'ANTUSDT', bybit: 'ANTUSDT' },
+  GOOGL: { pool: '0xd6f302e640d8b86e53317be4b8759d1595a2cb1f', qfex: 'GOOGL-USD', hyperliquid: 'xyz:GOOGL', aster: 'googlusdt', binance: 'GOOGLUSDT', bybit: 'GOOGLUSDT' },
+  AMD: { pool: '0x17b8d64e9eb5022f35d33a9213d0baf40507eb94', qfex: 'AMD-USD', hyperliquid: 'xyz:AMD', aster: 'amdusdt', binance: 'AMDUSDT', bybit: null },
+  MU: { pool: '0xe4c2ed44590ef7c5725264a16b8cb7dc1ebfbc18', qfex: 'MU-USD', hyperliquid: 'xyz:MU', aster: 'muusdt', binance: 'MUUSDT', bybit: 'MUUSDT' },
+  SNDK: { pool: '0x65c2e6b8d47329991d3ddfc5c5c630ac9cbcb75a', qfex: 'SNDK-USD', hyperliquid: 'xyz:SNDK', aster: 'sndkusdt', binance: 'SNDKUSDT', bybit: 'SNDKUSDT' },
+  SOXL: { pool: '0x246fb95333f064f15a09e9b8eec6542433bb55ee', qfex: 'SOXL-USD', hyperliquid: 'xyz:SOXL', aster: 'soxlusdt', binance: 'SOXLUSDT', bybit: 'SOXLUSDT' },
 };
 let stock = 'XAU';
 
